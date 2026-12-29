@@ -1,0 +1,7 @@
+name: ChatGuard
+version: 1.0.0
+main: purplecraft.chatguard.ChatGuard
+api-version: "1.18"
+author: PurpleCraft
+description: Restricts lookup-bearing chat lines to the sender (anti-spoiler); ordinary chat untouched.
+load: STARTUP

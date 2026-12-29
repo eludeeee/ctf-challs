@@ -1,0 +1,33 @@
+name: "La Peace"
+
+category: Web Exploitation
+
+description: |-
+  Its Not Diamond Bro
+
+  flag di /flag.txt
+
+  Author: eld
+
+connection_info: http://103.152.242.64:7000 / http://144.91.64.93:7000
+
+####### DON'T CHANGE #######
+value: 500
+type: dynamic
+extra:
+    initial: 500
+    decay: 20
+    minimum: 100
+    require_ai_source: true
+    require_solver: true
+####### DON'T CHANGE #######
+
+flags:
+  - "IFEST26{its_not_diamonds_bro_its_LA'PEACEEEEEEE_c4951a8e5a30ec3d013a6532f22ddf37754e910a529c617f179c2ce19843de02}"
+
+tags:
+  - Hard
+
+state: visible
+
+version: "0.1"

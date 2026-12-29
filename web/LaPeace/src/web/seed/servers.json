@@ -1,0 +1,843 @@
+[
+  {
+    "id": 5,
+    "name": "IronKingdom",
+    "ip": "play.ironkingdom.net",
+    "players_online": 375,
+    "max_players": 2000,
+    "uptime": 99.55,
+    "rank": "A",
+    "tags": [
+      "Bedwars",
+      "Anarchy",
+      "Vanilla"
+    ],
+    "banner": "#8b5cf6",
+    "votes": 97877,
+    "version": "1.19.2",
+    "country": "SE",
+    "leaderboard_rank": 1
+  },
+  {
+    "id": 17,
+    "name": "NovaMC",
+    "ip": "play.novamc.net",
+    "players_online": 3527,
+    "max_players": 1000,
+    "uptime": 99.04,
+    "rank": "C",
+    "tags": [
+      "Anarchy",
+      "Earth"
+    ],
+    "banner": "#a78bca",
+    "votes": 97641,
+    "version": "1.21",
+    "country": "DE",
+    "leaderboard_rank": 2
+  },
+  {
+    "id": 35,
+    "name": "RubyGaming",
+    "ip": "play.rubygaming.net",
+    "players_online": 3750,
+    "max_players": 500,
+    "uptime": 97.31,
+    "rank": "A",
+    "tags": [
+      "Prison"
+    ],
+    "banner": "#a855f7",
+    "votes": 92899,
+    "version": "1.20.4",
+    "country": "US",
+    "leaderboard_rank": 3
+  },
+  {
+    "id": 11,
+    "name": "EchoCore",
+    "ip": "play.echocore.net",
+    "players_online": 3105,
+    "max_players": 5000,
+    "uptime": 97.43,
+    "rank": "B",
+    "tags": [
+      "Prison",
+      "SkyWars",
+      "Skyblock"
+    ],
+    "banner": "#a78bca",
+    "votes": 91018,
+    "version": "1.20.4",
+    "country": "AU",
+    "leaderboard_rank": 4
+  },
+  {
+    "id": 42,
+    "name": "EchoHaven",
+    "ip": "play.echohaven.net",
+    "players_online": 2523,
+    "max_players": 5000,
+    "uptime": 98.62,
+    "rank": "C",
+    "tags": [
+      "Survival",
+      "Bedwars"
+    ],
+    "banner": "#c084fc",
+    "votes": 89397,
+    "version": "1.20.4",
+    "country": "NL",
+    "leaderboard_rank": 5
+  },
+  {
+    "id": 40,
+    "name": "PrismCraft",
+    "ip": "play.prismcraft.net",
+    "players_online": 1903,
+    "max_players": 2000,
+    "uptime": 98.74,
+    "rank": "B",
+    "tags": [
+      "Bedwars",
+      "Anarchy"
+    ],
+    "banner": "#8b5cf6",
+    "votes": 87874,
+    "version": "1.8.9",
+    "country": "SE",
+    "leaderboard_rank": 6
+  },
+  {
+    "id": 3,
+    "name": "CrystalSMP",
+    "ip": "play.crystalsmp.net",
+    "players_online": 3745,
+    "max_players": 2000,
+    "uptime": 99.41,
+    "rank": "S",
+    "tags": [
+      "Anarchy",
+      "Survival",
+      "Skyblock"
+    ],
+    "banner": "#5b21b6",
+    "votes": 85629,
+    "version": "1.16.5",
+    "country": "US",
+    "leaderboard_rank": 7
+  },
+  {
+    "id": 4,
+    "name": "PhantomCraft",
+    "ip": "play.phantomcraft.net",
+    "players_online": 1612,
+    "max_players": 1000,
+    "uptime": 97.31,
+    "rank": "A",
+    "tags": [
+      "Vanilla",
+      "Creative"
+    ],
+    "banner": "#8b5cf6",
+    "votes": 80107,
+    "version": "1.8.9",
+    "country": "NL",
+    "leaderboard_rank": 8
+  },
+  {
+    "id": 21,
+    "name": "OnyxByte",
+    "ip": "play.onyxbyte.net",
+    "players_online": 1552,
+    "max_players": 500,
+    "uptime": 98.28,
+    "rank": "S",
+    "tags": [
+      "Anarchy",
+      "Bedwars",
+      "SkyWars"
+    ],
+    "banner": "#9333ea",
+    "votes": 79081,
+    "version": "1.20.4",
+    "country": "FR",
+    "leaderboard_rank": 9
+  },
+  {
+    "id": 16,
+    "name": "EnderCraft",
+    "ip": "play.endercraft.net",
+    "players_online": 2451,
+    "max_players": 1000,
+    "uptime": 97.47,
+    "rank": "A",
+    "tags": [
+      "Skyblock"
+    ],
+    "banner": "#7c3aed",
+    "votes": 72145,
+    "version": "1.19.2",
+    "country": "FR",
+    "leaderboard_rank": 10
+  },
+  {
+    "id": 45,
+    "name": "MysticEmpire",
+    "ip": "play.mysticempire.net",
+    "players_online": 4001,
+    "max_players": 500,
+    "uptime": 97.6,
+    "rank": "B",
+    "tags": [
+      "Bedwars",
+      "Creative",
+      "Factions"
+    ],
+    "banner": "#c084fc",
+    "votes": 70908,
+    "version": "1.19.2",
+    "country": "CA",
+    "leaderboard_rank": 11
+  },
+  {
+    "id": 31,
+    "name": "CrystalZone",
+    "ip": "play.crystalzone.net",
+    "players_online": 3077,
+    "max_players": 500,
+    "uptime": 98.32,
+    "rank": "A",
+    "tags": [
+      "Anarchy",
+      "SkyWars",
+      "Factions"
+    ],
+    "banner": "#9333ea",
+    "votes": 68858,
+    "version": "1.19.2",
+    "country": "NL",
+    "leaderboard_rank": 12
+  },
+  {
+    "id": 24,
+    "name": "VoidSky",
+    "ip": "play.voidsky.net",
+    "players_online": 0,
+    "max_players": 500,
+    "uptime": 99.04,
+    "rank": "C",
+    "tags": [
+      "Earth",
+      "Skyblock",
+      "Creative"
+    ],
+    "banner": "#8e44ad",
+    "votes": 68688,
+    "version": "1.16.5",
+    "country": "SE",
+    "leaderboard_rank": 13
+  },
+  {
+    "id": 30,
+    "name": "DragonRealm",
+    "ip": "play.dragonrealm.net",
+    "players_online": 2202,
+    "max_players": 2000,
+    "uptime": 97.1,
+    "rank": "B",
+    "tags": [
+      "Bedwars"
+    ],
+    "banner": "#5b21b6",
+    "votes": 65181,
+    "version": "1.19.2",
+    "country": "AU",
+    "leaderboard_rank": 14
+  },
+  {
+    "id": 13,
+    "name": "VoidHaven",
+    "ip": "play.voidhaven.net",
+    "players_online": 1740,
+    "max_players": 2000,
+    "uptime": 98.6,
+    "rank": "B",
+    "tags": [
+      "Skyblock",
+      "Bedwars",
+      "Survival"
+    ],
+    "banner": "#7e22ce",
+    "votes": 65096,
+    "version": "1.8.9",
+    "country": "US",
+    "leaderboard_rank": 15
+  },
+  {
+    "id": 43,
+    "name": "DragonPvP",
+    "ip": "play.dragonpvp.net",
+    "players_online": 2012,
+    "max_players": 1000,
+    "uptime": 98.11,
+    "rank": "A",
+    "tags": [
+      "Earth",
+      "Prison",
+      "Creative"
+    ],
+    "banner": "#a855f7",
+    "votes": 65089,
+    "version": "1.8.9",
+    "country": "DE",
+    "leaderboard_rank": 16
+  },
+  {
+    "id": 20,
+    "name": "PrismZone",
+    "ip": "play.prismzone.net",
+    "players_online": 463,
+    "max_players": 500,
+    "uptime": 99.28,
+    "rank": "S",
+    "tags": [
+      "SkyWars",
+      "Vanilla"
+    ],
+    "banner": "#5b21b6",
+    "votes": 62066,
+    "version": "1.21",
+    "country": "US",
+    "leaderboard_rank": 17
+  },
+  {
+    "id": 38,
+    "name": "BlazeRealm",
+    "ip": "play.blazerealm.net",
+    "players_online": 1913,
+    "max_players": 500,
+    "uptime": 99.12,
+    "rank": "A",
+    "tags": [
+      "Factions",
+      "Creative"
+    ],
+    "banner": "#6d28d9",
+    "votes": 59189,
+    "version": "1.21",
+    "country": "DE",
+    "leaderboard_rank": 18
+  },
+  {
+    "id": 37,
+    "name": "DragonLegends",
+    "ip": "play.dragonlegends.net",
+    "players_online": 3235,
+    "max_players": 2000,
+    "uptime": 99.14,
+    "rank": "S",
+    "tags": [
+      "Vanilla",
+      "SkyWars",
+      "Skyblock"
+    ],
+    "banner": "#5b21b6",
+    "votes": 55538,
+    "version": "1.19.2",
+    "country": "FR",
+    "leaderboard_rank": 19
+  },
+  {
+    "id": 9,
+    "name": "RubyBlocks",
+    "ip": "play.rubyblocks.net",
+    "players_online": 2071,
+    "max_players": 1000,
+    "uptime": 97.66,
+    "rank": "B",
+    "tags": [
+      "Vanilla",
+      "Prison"
+    ],
+    "banner": "#8e44ad",
+    "votes": 54776,
+    "version": "1.21",
+    "country": "SE",
+    "leaderboard_rank": 20
+  },
+  {
+    "id": 23,
+    "name": "ZenithSMP",
+    "ip": "play.zenithsmp.net",
+    "players_online": 202,
+    "max_players": 2000,
+    "uptime": 98.75,
+    "rank": "B",
+    "tags": [
+      "Prison",
+      "Skyblock",
+      "Survival"
+    ],
+    "banner": "#8b5cf6",
+    "votes": 52764,
+    "version": "1.16.5",
+    "country": "NL",
+    "leaderboard_rank": 21
+  },
+  {
+    "id": 10,
+    "name": "RubySMP",
+    "ip": "play.rubysmp.net",
+    "players_online": 322,
+    "max_players": 500,
+    "uptime": 98.62,
+    "rank": "A",
+    "tags": [
+      "SkyWars",
+      "Factions",
+      "Creative"
+    ],
+    "banner": "#5b21b6",
+    "votes": 47064,
+    "version": "1.21",
+    "country": "CA",
+    "leaderboard_rank": 22
+  },
+  {
+    "id": 15,
+    "name": "SapphireMC",
+    "ip": "play.sapphiremc.net",
+    "players_online": 3609,
+    "max_players": 5000,
+    "uptime": 99.14,
+    "rank": "C",
+    "tags": [
+      "Factions",
+      "Creative",
+      "Survival"
+    ],
+    "banner": "#5b21b6",
+    "votes": 46328,
+    "version": "1.20.4",
+    "country": "GB",
+    "leaderboard_rank": 23
+  },
+  {
+    "id": 32,
+    "name": "IronCore",
+    "ip": "play.ironcore.net",
+    "players_online": 1046,
+    "max_players": 5000,
+    "uptime": 98.14,
+    "rank": "C",
+    "tags": [
+      "Skyblock"
+    ],
+    "banner": "#6d28d9",
+    "votes": 43400,
+    "version": "1.21",
+    "country": "CA",
+    "leaderboard_rank": 24
+  },
+  {
+    "id": 41,
+    "name": "TitanZone",
+    "ip": "play.titanzone.net",
+    "players_online": 292,
+    "max_players": 1000,
+    "uptime": 98.88,
+    "rank": "C",
+    "tags": [
+      "Anarchy",
+      "Bedwars",
+      "Earth"
+    ],
+    "banner": "#6d28d9",
+    "votes": 39042,
+    "version": "1.16.5",
+    "country": "GB",
+    "leaderboard_rank": 25
+  },
+  {
+    "id": 7,
+    "name": "AbyssCore",
+    "ip": "play.abysscore.net",
+    "players_online": 2072,
+    "max_players": 500,
+    "uptime": 98.66,
+    "rank": "C",
+    "tags": [
+      "Vanilla",
+      "Survival"
+    ],
+    "banner": "#5b21b6",
+    "votes": 37733,
+    "version": "1.21",
+    "country": "US",
+    "leaderboard_rank": 26
+  },
+  {
+    "id": 29,
+    "name": "VortexNation",
+    "ip": "play.vortexnation.net",
+    "players_online": 465,
+    "max_players": 1000,
+    "uptime": 97.3,
+    "rank": "B",
+    "tags": [
+      "Creative",
+      "Factions"
+    ],
+    "banner": "#8b5cf6",
+    "votes": 33419,
+    "version": "1.19.2",
+    "country": "AU",
+    "leaderboard_rank": 27
+  },
+  {
+    "id": 36,
+    "name": "NovaZone",
+    "ip": "play.novazone.net",
+    "players_online": 375,
+    "max_players": 500,
+    "uptime": 98.72,
+    "rank": "B",
+    "tags": [
+      "Vanilla"
+    ],
+    "banner": "#c084fc",
+    "votes": 32446,
+    "version": "1.8.9",
+    "country": "CA",
+    "leaderboard_rank": 28
+  },
+  {
+    "id": 26,
+    "name": "CrystalNetwork",
+    "ip": "play.crystalnetwork.net",
+    "players_online": 1649,
+    "max_players": 2000,
+    "uptime": 98.16,
+    "rank": "B",
+    "tags": [
+      "Creative"
+    ],
+    "banner": "#8e44ad",
+    "votes": 28342,
+    "version": "1.21",
+    "country": "SE",
+    "leaderboard_rank": 29
+  },
+  {
+    "id": 6,
+    "name": "EchoCraft",
+    "ip": "play.echocraft.net",
+    "players_online": 3994,
+    "max_players": 2000,
+    "uptime": 99.2,
+    "rank": "B",
+    "tags": [
+      "Skyblock",
+      "Bedwars"
+    ],
+    "banner": "#8b5cf6",
+    "votes": 22347,
+    "version": "1.8.9",
+    "country": "DE",
+    "leaderboard_rank": 30
+  },
+  {
+    "id": 14,
+    "name": "ShadowNetwork",
+    "ip": "play.shadownetwork.net",
+    "players_online": 3816,
+    "max_players": 500,
+    "uptime": 99.75,
+    "rank": "C",
+    "tags": [
+      "Survival",
+      "Bedwars"
+    ],
+    "banner": "#9333ea",
+    "votes": 21326,
+    "version": "1.21",
+    "country": "FR",
+    "leaderboard_rank": 31
+  },
+  {
+    "id": 27,
+    "name": "EmberEmpire",
+    "ip": "play.emberempire.net",
+    "players_online": 702,
+    "max_players": 2000,
+    "uptime": 98.45,
+    "rank": "A",
+    "tags": [
+      "Skyblock",
+      "Prison",
+      "Bedwars"
+    ],
+    "banner": "#7c3aed",
+    "votes": 19958,
+    "version": "1.20.4",
+    "country": "US",
+    "leaderboard_rank": 32
+  },
+  {
+    "id": 44,
+    "name": "SolarPvP",
+    "ip": "play.solarpvp.net",
+    "players_online": 1753,
+    "max_players": 1000,
+    "uptime": 97.58,
+    "rank": "C",
+    "tags": [
+      "SkyWars",
+      "Skyblock",
+      "Survival"
+    ],
+    "banner": "#8b5cf6",
+    "votes": 18244,
+    "version": "1.21",
+    "country": "US",
+    "leaderboard_rank": 33
+  },
+  {
+    "id": 8,
+    "name": "SapphireCore",
+    "ip": "play.sapphirecore.net",
+    "players_online": 2845,
+    "max_players": 5000,
+    "uptime": 97.21,
+    "rank": "B",
+    "tags": [
+      "Vanilla",
+      "Factions",
+      "Prison"
+    ],
+    "banner": "#9333ea",
+    "votes": 17893,
+    "version": "1.19.2",
+    "country": "NL",
+    "leaderboard_rank": 34
+  },
+  {
+    "id": 33,
+    "name": "SapphireUniverse",
+    "ip": "play.sapphireuniverse.net",
+    "players_online": 2217,
+    "max_players": 2000,
+    "uptime": 97.32,
+    "rank": "A",
+    "tags": [
+      "Creative"
+    ],
+    "banner": "#5b21b6",
+    "votes": 16960,
+    "version": "1.16.5",
+    "country": "DE",
+    "leaderboard_rank": 35
+  },
+  {
+    "id": 2,
+    "name": "EchoRealm",
+    "ip": "play.echorealm.net",
+    "players_online": 4140,
+    "max_players": 2000,
+    "uptime": 99.66,
+    "rank": "C",
+    "tags": [
+      "Factions",
+      "Survival",
+      "Creative"
+    ],
+    "banner": "#8e44ad",
+    "votes": 15586,
+    "version": "1.19.2",
+    "country": "FR",
+    "leaderboard_rank": 36
+  },
+  {
+    "id": 12,
+    "name": "EnderWorld",
+    "ip": "play.enderworld.net",
+    "players_online": 4028,
+    "max_players": 5000,
+    "uptime": 99.99,
+    "rank": "S",
+    "tags": [
+      "Vanilla",
+      "SkyWars",
+      "Prison"
+    ],
+    "banner": "#a78bca",
+    "votes": 14950,
+    "version": "1.21",
+    "country": "CA",
+    "leaderboard_rank": 37
+  },
+  {
+    "id": 39,
+    "name": "PurpleEmpire",
+    "ip": "play.purpleempire.net",
+    "players_online": 2148,
+    "max_players": 2000,
+    "uptime": 98.32,
+    "rank": "B",
+    "tags": [
+      "Prison",
+      "Anarchy",
+      "Earth"
+    ],
+    "banner": "#5b21b6",
+    "votes": 14519,
+    "version": "1.8.9",
+    "country": "US",
+    "leaderboard_rank": 38
+  },
+  {
+    "id": 1,
+    "name": "VortexFactions",
+    "ip": "play.vortexfactions.net",
+    "players_online": 1357,
+    "max_players": 2000,
+    "uptime": 98.15,
+    "rank": "B",
+    "tags": [
+      "SkyWars",
+      "Prison"
+    ],
+    "banner": "#c084fc",
+    "votes": 14374,
+    "version": "1.19.2",
+    "country": "NL",
+    "leaderboard_rank": 39
+  },
+  {
+    "id": 25,
+    "name": "SolarGaming",
+    "ip": "play.solargaming.net",
+    "players_online": 1746,
+    "max_players": 500,
+    "uptime": 98.38,
+    "rank": "B",
+    "tags": [
+      "Creative",
+      "Survival",
+      "Bedwars"
+    ],
+    "banner": "#7c3aed",
+    "votes": 14166,
+    "version": "1.21",
+    "country": "NL",
+    "leaderboard_rank": 40
+  },
+  {
+    "id": 34,
+    "name": "SapphireNetwork",
+    "ip": "play.sapphirenetwork.net",
+    "players_online": 4131,
+    "max_players": 5000,
+    "uptime": 99.1,
+    "rank": "B",
+    "tags": [
+      "SkyWars",
+      "Anarchy",
+      "Survival"
+    ],
+    "banner": "#6d28d9",
+    "votes": 12273,
+    "version": "1.19.2",
+    "country": "NL",
+    "leaderboard_rank": 41
+  },
+  {
+    "id": 28,
+    "name": "VoidKingdom",
+    "ip": "play.voidkingdom.net",
+    "players_online": 2881,
+    "max_players": 500,
+    "uptime": 97.93,
+    "rank": "S",
+    "tags": [
+      "Anarchy",
+      "SkyWars",
+      "Vanilla"
+    ],
+    "banner": "#5b21b6",
+    "votes": 11927,
+    "version": "1.21",
+    "country": "GB",
+    "leaderboard_rank": 42
+  },
+  {
+    "id": 46,
+    "name": "NexusCore",
+    "ip": "play.nexuscore.net",
+    "players_online": 2340,
+    "max_players": 500,
+    "uptime": 99.85,
+    "rank": "S",
+    "tags": [
+      "Factions"
+    ],
+    "banner": "#6d28d9",
+    "votes": 11166,
+    "version": "1.21",
+    "country": "FR",
+    "leaderboard_rank": 43
+  },
+  {
+    "id": 18,
+    "name": "EnderRealm",
+    "ip": "play.enderrealm.net",
+    "players_online": 1115,
+    "max_players": 2000,
+    "uptime": 97.82,
+    "rank": "C",
+    "tags": [
+      "Survival"
+    ],
+    "banner": "#9333ea",
+    "votes": 7809,
+    "version": "1.16.5",
+    "country": "DE",
+    "leaderboard_rank": 44
+  },
+  {
+    "id": 22,
+    "name": "LunarByte",
+    "ip": "play.lunarbyte.net",
+    "players_online": 3578,
+    "max_players": 500,
+    "uptime": 98.28,
+    "rank": "B",
+    "tags": [
+      "Creative"
+    ],
+    "banner": "#6d28d9",
+    "votes": 6826,
+    "version": "1.19.2",
+    "country": "AU",
+    "leaderboard_rank": 45
+  },
+  {
+    "id": 19,
+    "name": "ObsidianSky",
+    "ip": "play.obsidiansky.net",
+    "players_online": 2280,
+    "max_players": 2000,
+    "uptime": 97.47,
+    "rank": "S",
+    "tags": [
+      "Factions",
+      "Earth"
+    ],
+    "banner": "#c084fc",
+    "votes": 5118,
+    "version": "1.8.9",
+    "country": "US",
+    "leaderboard_rank": 46
+  }
+]

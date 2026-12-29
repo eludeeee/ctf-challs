@@ -1,0 +1,94 @@
+
+services:
+  web:
+    build: ./web
+    container_name: pc-web
+    restart: unless-stopped
+    ports:
+      - "7000:7000"
+      - "7821:7821"
+    networks:
+      - ctf-net
+      - broker-net
+    extra_hosts:
+      - "token-api:127.0.0.1"
+    environment:
+      - PUBLIC_HOST=103.152.242.64
+      - BROKER_URL=http://broker:8090
+      - BROKER_TOKEN=purplecraft-broker-shared-9f13c7
+      - WHITELIST_FILE=/wl/allow.txt
+      - FLASK_SECRET=DS9lLVLiAeerow1s9Kk864ZJrwrgY6k5CrfX13SrAdC2jQabjokdBrtUKnsJ4_V8
+    volumes:
+      - web-data:/data
+      - wl-data:/wl
+    depends_on:
+      - broker
+    security_opt:
+      - no-new-privileges:true
+    shm_size: 256m
+
+  mc-box:
+    build: ./mc-box
+    container_name: pc-mc-box
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
+    networks:
+      - ctf-net
+    ports:
+      - "7655:7655"
+    environment:
+      - WHITELIST_ALWAYS=eludeee
+    volumes:
+      - wl-data:/opt/mcbox/whitelist
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETUID
+      - SETGID
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 512
+    mem_limit: 2560m
+
+  foothold:
+    build: ./foothold
+    image: lapeace-foothold:latest
+    command: ["/bin/true"]
+    restart: "no"
+    network_mode: "none"
+
+  broker:
+    build: ./broker
+    container_name: pc-broker
+    restart: unless-stopped
+    networks:
+      - broker-net
+    volumes:
+      - ${DOCKER_SOCK:-/var/run/docker.sock}:/var/run/docker.sock
+    environment:
+      - FOOTHOLD_IMAGE=lapeace-foothold:latest
+      - FOOTHOLD_NETWORK=lapeace_ctf-net
+      - FOOTHOLD_IDLE_TIMEOUT=300
+      - FOOTHOLD_MEM=512m
+      - FOOTHOLD_PIDS=200
+      - FOOTHOLD_MAX=30
+      - BROKER_TOKEN=purplecraft-broker-shared-9f13c7
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 256m
+
+networks:
+  ctf-net:
+    driver: bridge
+    name: lapeace_ctf-net
+  broker-net:
+    driver: bridge
+    internal: true
+
+volumes:
+  web-data:
+  wl-data:

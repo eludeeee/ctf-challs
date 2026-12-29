@@ -1,0 +1,13 @@
+body { font-family: Georgia, "Times New Roman", serif; margin: 0; background: #f4f6f8; color: #22303a; }
+header { background: #1f3a4d; color: #fff; padding: 14px 28px; }
+header h1 { margin: 0; font-size: 22px; }
+header a { color: #fff; text-decoration: none; }
+nav { margin-top: 6px; }
+nav a { color: #bcd6e6; margin-right: 14px; text-decoration: none; font-size: 14px; }
+main { max-width: 880px; margin: 24px auto; padding: 0 16px; }
+footer { text-align: center; color: #7c8b96; font-size: 12px; margin: 40px 0; }
+table { border-collapse: collapse; width: 100%; background: #fff; }
+th, td { border: 1px solid #d7dfe5; padding: 6px 10px; text-align: left; font-size: 14px; }
+th { background: #e8eef3; }
+a { color: #17608a; }
+.hint { color: #7c8b96; font-size: 13px; }

@@ -1,0 +1,9 @@
+# runtime / build artifacts
+**/uploads/*
+!**/uploads/.gitkeep
+.env
+*.pyc
+__pycache__/
+
+# stray minecraft region backup
+web/LaPeace/src/mc-box/world/region/*.backup

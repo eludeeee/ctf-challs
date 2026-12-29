@@ -1,0 +1,44 @@
+name: "mbudi"
+category: Web Exploitation
+description: |-
+  The Northwind Freight Terminal staff portal is where the night-shift crew
+  logs maintenance reports, checks the staff roster, and searches old reports
+  through a long-forgotten legacy page. The terminal manager swears nothing
+  has changed in years.
+
+    Author: eld
+
+    Note: Chall ini boleh pake nmap tapi 1 port at a time ya
+
+
+    Flag di /home/{user}
+####### DON'T CHANGE #######
+value: 500
+type: dynamic
+extra:
+    initial: 500
+    decay: 10
+    minimum: 100
+####### DON'T CHANGE #######
+
+connection_info: http://18.142.213.62:9999
+
+flags:
+  - NCW26{YAHAHAHAHAHHAHA_*sshole_02712872b45dd25fbdbb}
+
+files: []
+
+hints:
+  - title: Hint 1
+    content: '*sshole'
+
+  - title: Hint 2
+    content: Read,something is misconfigured
+
+  - title: Hint 3
+    content: Outfile
+
+# Wave : 1
+state: visible
+
+version: "0.1"

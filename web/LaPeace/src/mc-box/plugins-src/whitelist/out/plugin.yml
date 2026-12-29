@@ -1,0 +1,7 @@
+name: PurpleWhitelist
+version: 1.0.0
+main: purplecraft.wl.PurpleWhitelist
+api-version: "1.18"
+author: PurpleCraft
+description: File-backed join gate; only usernames in the shared allow-file may connect. Ops in WHITELIST_ALWAYS bypass it.
+load: STARTUP
